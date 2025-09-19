@@ -1,0 +1,20 @@
+[11-Sep-2025 13:28:24 UTC] WordPress database error Table 'local.wp_gla_ads_recommendations' doesn't exist for query SELECT * FROM `wp_gla_ads_recommendations`
+WHERE
+recommendation_type = 'IMPROVE_PERFORMANCE_MAX_AD_STRENGTH' made by require('wp-admin/menu.php'), require_once('wp-admin/includes/menu.php'), do_action('admin_menu'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\GoogleListingsAndAds\Menu\NotificationManager->display_aggregated_notification_pill, Automattic\WooCommerce\GoogleListingsAndAds\Menu\NotificationManager->initial_notification_count, Automattic\WooCommerce\GoogleListingsAndAds\Ads\AdsRecommendationsService->get_recommendations, Automattic\WooCommerce\GoogleListingsAndAds\DB\Query->get_results, Automattic\WooCommerce\GoogleListingsAndAds\DB\Query->query_results
+[13-Sep-2025 20:05:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_gallery_image_ids() on bool in C:\Users\Dylan\Local Sites\laviedesplantes\app\public\wp-content\plugins\elementor\modules\ai\module.php:351
+Stack trace:
+#0 C:\Users\Dylan\Local Sites\laviedesplantes\app\public\wp-includes\class-wp-hook.php(324): Elementor\Modules\Ai\Module->get_product_images_ajax('')
+#1 C:\Users\Dylan\Local Sites\laviedesplantes\app\public\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#2 C:\Users\Dylan\Local Sites\laviedesplantes\app\public\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#3 C:\Users\Dylan\Local Sites\laviedesplantes\app\public\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#4 {main}
+  thrown in C:\Users\Dylan\Local Sites\laviedesplantes\app\public\wp-content\plugins\elementor\modules\ai\module.php on line 351
+[13-Sep-2025 20:07:22 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_gallery_image_ids() on bool in C:\Users\Dylan\Local Sites\laviedesplantes\app\public\wp-content\plugins\elementor\modules\ai\module.php:351
+Stack trace:
+#0 C:\Users\Dylan\Local Sites\laviedesplantes\app\public\wp-includes\class-wp-hook.php(324): Elementor\Modules\Ai\Module->get_product_images_ajax('')
+#1 C:\Users\Dylan\Local Sites\laviedesplantes\app\public\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#2 C:\Users\Dylan\Local Sites\laviedesplantes\app\public\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#3 C:\Users\Dylan\Local Sites\laviedesplantes\app\public\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#4 {main}
+  thrown in C:\Users\Dylan\Local Sites\laviedesplantes\app\public\wp-content\plugins\elementor\modules\ai\module.php on line 351
+[19-Sep-2025 15:25:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in C:\Users\Dylan\Local Sites\laviedesplantes\app\public\wp-content\plugins\woocommerce\vendor\automattic\jetpack-connection\src\class-manager.php on line 2090
